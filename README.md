@@ -34,7 +34,7 @@ I turn messy data into clear stories—and occasionally turn coffee into code.
 | **Olist Sales Dashboard** | End-to-end sales analysis: SQL cleaning → Power BI dashboard | SQL, Power BI |
 | **Chicken 'n' More Tracker** | Excel template for restaurant sales, inventory, and product analysis | Excel |
 | **Computational_Jazz** | Experimental Python project (because why not?) | Python |
-| **Retro-Chat-Beta** | Ephemeral chat system—messages vanish, memories remain | Blade |
+| **Retro-Chat-Beta** | Ephemeral chat system—messages vanish, memories remain | Laravel |
 | **Student System** | PHP-based student management system | PHP |
 
 ---
